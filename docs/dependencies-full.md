@@ -62,7 +62,7 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | ctr | 0.10.1 | MIT OR Apache-2.0 | runtime |
 | ctutils | 0.4.8 | Apache-2.0 OR MIT | runtime |
 | cursor-icon | 1.2.0 | MIT OR Apache-2.0 OR Zlib | runtime |
-| curve25519-dalek | 5.0.0 | BSD-3-Clause | runtime |
+| curve25519-dalek | 5.1.0 | BSD-3-Clause | runtime |
 | curve25519-dalek-derive | 0.1.1 | MIT/Apache-2.0 | runtime |
 | dashmap | 6.2.1 | MIT | runtime |
 | data-encoding | 2.11.1 | MIT | runtime |
@@ -294,7 +294,7 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | serde_spanned | 1.1.3 | MIT OR Apache-2.0 | build/test |
 | serdect | 0.4.3 | Apache-2.0 OR MIT | runtime |
 | sha1 | 0.11.0 | MIT OR Apache-2.0 | runtime |
-| sha2 | 0.11.2 | MIT OR Apache-2.0 | runtime |
+| sha2 | 0.11.3 | MIT OR Apache-2.0 | runtime |
 | sha3 | 0.12.0 | MIT OR Apache-2.0 | runtime |
 | shake | 0.1.0 | MIT OR Apache-2.0 | runtime |
 | shlex | 2.0.1 | MIT OR Apache-2.0 | build/test |
