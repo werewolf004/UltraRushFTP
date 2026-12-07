@@ -227,7 +227,7 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | phf_generator | 0.11.3 | MIT | build/test |
 | phf_macros | 0.11.3 | MIT | build/test |
 | phf_shared | 0.11.3 | MIT | build/test |
-| pin-project-lite | 0.2.18 | Apache-2.0 OR MIT | runtime |
+| pin-project-lite | 0.2.19 | Apache-2.0 OR MIT | runtime |
 | pkcs1 | 0.8.0 | Apache-2.0 OR MIT | runtime |
 | pkcs5 | 0.8.1 | Apache-2.0 OR MIT | runtime |
 | pkcs8 | 0.11.0 | Apache-2.0 OR MIT | runtime |
@@ -290,7 +290,7 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | serde_bytes | 0.11.19 | MIT OR Apache-2.0 | runtime |
 | serde_core | 1.0.229 | MIT OR Apache-2.0 | runtime |
 | serde_derive | 1.0.229 | MIT OR Apache-2.0 | runtime |
-| serde_json | 1.0.154 | MIT OR Apache-2.0 | runtime |
+| serde_json | 1.0.157 | MIT OR Apache-2.0 | runtime |
 | serde_spanned | 1.1.3 | MIT OR Apache-2.0 | build/test |
 | serdect | 0.4.3 | Apache-2.0 OR MIT | runtime |
 | sha1 | 0.11.0 | MIT OR Apache-2.0 | runtime |
