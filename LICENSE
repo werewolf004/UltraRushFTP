@@ -10,26 +10,36 @@ associated files (the "Software"), is the exclusive property of the copyright ho
    sell, rent, lend, host as a service, or otherwise make the Software available to any
    third party, in whole or in part.
 
-2. Persons expressly authorised in writing by the copyright holder (for example
-   contributors invited to the private repository) may use, build and modify the Software
-   solely to contribute to it. Contributions become part of the Software under this licence
+2. Use of the official releases. Anyone may download the official releases published by
+   the copyright holder on the GitHub repository werewolf004/UltraRushFTP (installer,
+   archives and their contents), install them on any number of computers and use them free
+   of charge, for private or professional purposes. This permission does not cover
+   redistributing those files or links to copies of them hosted elsewhere, selling them,
+   or distributing modified versions; each user must obtain the releases from the
+   repository. The source code published in the repository may be viewed, and forked on
+   GitHub, to the extent the GitHub Terms of Service require; no other right to it is
+   granted.
+
+3. Persons expressly authorised in writing by the copyright holder (for example
+   contributors invited to the repository) may use, build and modify the Software solely
+   to contribute to it. Contributions become part of the Software under this licence
    (see CONTRIBUTING.md).
 
-3. You may not remove or alter any copyright, licence or attribution notice, and you may
+4. You may not remove or alter any copyright, licence or attribution notice, and you may
    not reverse engineer the binaries except to the extent applicable law expressly permits
    it notwithstanding this limitation.
 
-4. Third-party components included in the Software remain under their own licences, listed
+5. Third-party components included in the Software remain under their own licences, listed
    in docs/DEPENDENCIES.md; their notices are shipped in THIRD-PARTY-LICENSES.txt with every
    release. Nothing in this licence restricts the rights those licences grant.
 
-5. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+6. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
    INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
    PURPOSE AND NON-INFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY
    CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
    ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
 
-6. Any use in breach of these terms terminates every permission automatically.
+7. Any use in breach of these terms terminates every permission automatically.
 
 A French translation is provided in LICENSE.fr.md for convenience; this English text
 prevails in case of discrepancy.

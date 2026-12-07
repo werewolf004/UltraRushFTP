@@ -9,6 +9,13 @@ GitHub release with the same tag.
 
 ## [Unreleased]
 
+### Changed
+
+- Licence: anyone may now download the official releases from the GitHub repository,
+  install them and use them free of charge, privately or professionally. Redistribution,
+  sale and modified versions still need written permission. "Private repository" no
+  longer appears in the licence.
+
 ## [0.16.1] - 2026-11-26
 
 New application icon.

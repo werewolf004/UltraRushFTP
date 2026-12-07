@@ -10,6 +10,13 @@ la traduction.
 
 ## [Non publié]
 
+### Modifié
+
+- Licence : chacun peut maintenant télécharger les versions officielles sur le dépôt
+  GitHub, les installer et les utiliser gratuitement, à titre privé ou professionnel. La
+  redistribution, la vente et les versions modifiées demandent toujours une autorisation
+  écrite. La licence ne parle plus de « dépôt privé ».
+
 ## [0.16.1] - 2026-11-26
 
 Nouvelle icône de l'application.
