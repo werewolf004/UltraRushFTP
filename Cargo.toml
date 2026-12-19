@@ -18,7 +18,7 @@ license-file = "LICENSE"
 authors = ["werewolf004"]
 repository = "https://github.com/werewolf004/UltraRushFTP"
 publish = false
-rust-version = "1.99"
+rust-version = "1.100"
 
 [workspace.dependencies]
 urftp-core = { path = "crates/urftp-core" }

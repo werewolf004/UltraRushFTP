@@ -77,7 +77,7 @@ programme.
 
 | Outil | Usage |
 |---|---|
-| Rust 1.99.1 (`rust-toolchain.toml`) avec `clippy`, `rustfmt` et la cible `i686-pc-windows-msvc` | Compilation, analyse, formatage |
+| Rust 1.100.1 (`rust-toolchain.toml`) avec `clippy`, `rustfmt` et la cible `i686-pc-windows-msvc` | Compilation, analyse, formatage |
 | Visual Studio Build Tools (éditeur de liens MSVC, SDK Windows) | Édition des liens sous Windows |
 | `cargo-deny` | Vérification des licences, alertes et sources |
 | PowerShell 7 | Scripts de `scripts/` (exports de la DLL, journal des changements, dépendances, captures, paquets, signature) |

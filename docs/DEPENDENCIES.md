@@ -75,7 +75,7 @@ exceptions). The DLL is never in the repository, the zip or the installer of the
 
 | Tool | Use |
 |---|---|
-| Rust 1.99.1 (`rust-toolchain.toml`) with `clippy`, `rustfmt` and the `i686-pc-windows-msvc` target | Build, lint, format |
+| Rust 1.100.1 (`rust-toolchain.toml`) with `clippy`, `rustfmt` and the `i686-pc-windows-msvc` target | Build, lint, format |
 | Visual Studio Build Tools (MSVC linker, Windows SDK) | Linking on Windows |
 | `cargo-deny` | Licence, advisory and source checks |
 | PowerShell 7 | Scripts in `scripts/` (DLL exports, changelog, dependencies, screenshots, packaging, signing) |

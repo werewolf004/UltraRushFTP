@@ -15,6 +15,20 @@ GitHub release with the same tag.
   install them and use them free of charge, privately or professionally. Redistribution,
   sale and modified versions still need written permission. "Private repository" no
   longer appears in the licence.
+- egui / eframe 0.38, egui_dock 0.23, russh 0.66, Rust 1.100.1, and the compatible updates
+  of about 80 other crates. The SSH algorithms offered to the servers are unchanged.
+
+### Security
+
+- `p521` 0.14.1 (RUSTSEC-2026-0662), `curve25519-dalek` 5.1 (RUSTSEC-2026-0620) and
+  `serde_json` 1.0.157 (RUSTSEC-2026-0649). russh 0.66 also refuses a user certificate
+  presented as the key of a server (GHSA-x27v-4rm5-89m6).
+
+### Fixed
+
+- Light theme: the percentage is readable on the progress bars of the queue.
+- *Options › Notifications*: the sound fields are wide enough to read.
+- French help of the command designer: a character missing from the fonts.
 
 ## [0.16.1] - 2026-11-26
 

@@ -16,6 +16,21 @@ la traduction.
   GitHub, les installer et les utiliser gratuitement, à titre privé ou professionnel. La
   redistribution, la vente et les versions modifiées demandent toujours une autorisation
   écrite. La licence ne parle plus de « dépôt privé ».
+- egui / eframe 0.38, egui_dock 0.23, russh 0.66, Rust 1.100.1, et les mises à jour
+  compatibles d'environ 80 autres crates. Les algorithmes SSH proposés aux serveurs ne
+  changent pas.
+
+### Sécurité
+
+- `p521` 0.14.1 (RUSTSEC-2026-0662), `curve25519-dalek` 5.1 (RUSTSEC-2026-0620) et
+  `serde_json` 1.0.157 (RUSTSEC-2026-0649). russh 0.66 refuse aussi un certificat
+  d'utilisateur présenté comme clé d'un serveur (GHSA-x27v-4rm5-89m6).
+
+### Corrigé
+
+- Thème clair : le pourcentage est lisible sur les barres de progression de la file.
+- *Options › Notifications* : les champs des sons sont assez larges pour être lus.
+- Aide française du concepteur de commandes : un caractère absent des polices.
 
 ## [0.16.1] - 2026-11-26
 

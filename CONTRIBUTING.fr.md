@@ -9,7 +9,7 @@ bienvenues de la part des collaborateurs invités par le propriétaire, selon le
 ## Mise en place
 
 1. Windows 10 ou plus récent, [Rust](https://rustup.rs) (la version est choisie par
-   `rust-toolchain.toml` : 1.99.1 avec `clippy`, `rustfmt` et la cible 32 bits),
+   `rust-toolchain.toml` : 1.100.1 avec `clippy`, `rustfmt` et la cible 32 bits),
    Visual Studio Build Tools (MSVC et SDK Windows), PowerShell 7.
 2. Facultatif : `cargo install --locked cargo-deny` pour lancer les vérifications des
    dépendances en local.

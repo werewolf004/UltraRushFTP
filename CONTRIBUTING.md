@@ -9,7 +9,7 @@ from collaborators invited by the owner, under the terms of the [LICENSE](LICENS
 ## Set-up
 
 1. Windows 10 or later, [Rust](https://rustup.rs) (the version is selected by
-   `rust-toolchain.toml`: 1.99.1 with `clippy`, `rustfmt` and the 32-bit target),
+   `rust-toolchain.toml`: 1.100.1 with `clippy`, `rustfmt` and the 32-bit target),
    Visual Studio Build Tools (MSVC and the Windows SDK), PowerShell 7.
 2. Optional: `cargo install --locked cargo-deny` to run the dependency checks locally.
 3. Check that everything works:
