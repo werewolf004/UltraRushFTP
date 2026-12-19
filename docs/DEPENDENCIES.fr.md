@@ -35,7 +35,7 @@ générée par `scripts/generate-dependencies.ps1` dans
 | `ring` | 0.17 | Apache-2.0 AND ISC | proto, core | Empreintes SHA-256, fournisseur cryptographique de rustls et russh ; PBKDF2 du mot de passe maître |
 | `p521` | 0.14 | Apache-2.0 / MIT | proto | Vérification ECDSA P-521 des certificats des serveurs (absente de ring) |
 | `sha2` | 0.11 | MIT / Apache-2.0 | proto | Hachages des signatures P-521 |
-| `russh` | 0.65 | Apache-2.0 | proto | Client SSH (transport de SFTP) |
+| `russh` | 0.66 | Apache-2.0 | proto | Client SSH (transport de SFTP) |
 | `russh-sftp` | 4.0 | Apache-2.0 | proto | Protocole SFTP |
 | `encoding_rs` | 0.8 | (Apache-2.0 / MIT) AND BSD-3-Clause | proto | Jeux de caractères des serveurs non UTF-8 |
 | `flate2` | 1.1 | MIT / Apache-2.0 | proto | `MODE Z` (compression zlib du canal de données), moteur en Rust pur |
@@ -51,15 +51,15 @@ générée par `scripts/generate-dependencies.ps1` dans
 | `base64` | 0.23 | MIT / Apache-2.0 | core | Codage des secrets, imports |
 | `windows-sys` | 0.61 | MIT / Apache-2.0 | sys | API Win32 (fenêtres, mémoire partagée, DPAPI, alimentation, espace disque, presse-papiers, état des touches, zone de notification, sons, heure locale) |
 | `windows` | 0.62 | MIT / Apache-2.0 | sys | Interfaces COM du shell Windows (menu de l'Explorateur des panneaux locaux : `IShellFolder`, `IContextMenu`), absentes de `windows-sys` |
-| `eframe` | 0.37 | MIT / Apache-2.0 | gui | Fenêtre native et rendu pour egui |
-| `egui_extras` | 0.37 | MIT / Apache-2.0 | gui | Tableaux des panneaux de fichiers et de la file |
-| `egui_dock` | 0.22 | MIT | gui | Panneaux réorganisables dans chaque onglet (fonctionnalité `serde` : dispositions enregistrées) |
+| `eframe` | 0.38 | MIT / Apache-2.0 | gui | Fenêtre native et rendu pour egui |
+| `egui_extras` | 0.38 | MIT / Apache-2.0 | gui | Tableaux des panneaux de fichiers et de la file |
+| `egui_dock` | 0.23 | MIT | gui | Panneaux réorganisables dans chaque onglet (fonctionnalité `serde` : dispositions enregistrées) |
 | `rfd` | 0.18 | MIT | gui | Dialogues de fichiers et boîtes de message natifs |
 | `sys-locale` | 0.3 | MIT / Apache-2.0 | i18n | Langue de l'interface de Windows |
 | `rand` | 0.10 | MIT / Apache-2.0 | proto (tests) | Données de test |
 | `rcgen` | 0.14 | MIT / Apache-2.0 | proto (tests) | Certificats de test du serveur FTPS de test |
 | `embed-resource` | 3.0 | MIT | gui, cli, rushmirc (compilation) | Compile et lie les ressources Windows (icône, informations de version, manifeste ; `build/winres.rs`) |
-| `egui_kittest` | 0.37 | MIT / Apache-2.0 | gui (tests) | Tests de l'interface par l'arbre AccessKit (clavier, noms, taille des cibles) ; captures de la documentation dessinées hors écran (`wgpu`) |
+| `egui_kittest` | 0.38 | MIT / Apache-2.0 | gui (tests) | Tests de l'interface par l'arbre AccessKit (clavier, noms, taille des cibles) ; captures de la documentation dessinées hors écran (`wgpu`) |
 
 « / » signifie « ou » (la crate laisse le choix de la licence).
 

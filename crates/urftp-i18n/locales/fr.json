@@ -950,7 +950,7 @@
   "options.ui_command_param_p": "%p          Dossier courant",
   "options.ui_command_param_c": "%c          Texte du presse-papiers",
   "options.ui_command_param_d": "%d[libellé] Demande un texte au lancement de la commande",
-  "options.ui_command_param_n": "%1 … %9     Réponse à la Nᵉ question",
+  "options.ui_command_param_n": "%1 … %9     Réponse à la question n° N",
   "options.ui_command_param_all": "%all%       Envoyer à tous les sites connectés",
   "options.ui_command_param_clearbuf": "%clearbuf%  Vider le cache des dossiers et relister le dossier",
   "options.ui_command_param_window": "&window     Afficher les réponses dans une fenêtre",

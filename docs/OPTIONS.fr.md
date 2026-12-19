@@ -560,7 +560,7 @@ des panneaux distants ; le nom d'une commande qui pose des questions finit par `
 | `%p` | Dossier courant du panneau distant |
 | `%c` | Texte du presse-papiers |
 | `%d[libellé]` | Demande un texte au lancement, avec ce libellé (un champ par `%d`, dans l'ordre) |
-| `%1` … `%9` | Réponse à la Nᵉ question (un numéro sans son `%d` la demande aussi) |
+| `%1` … `%9` | Réponse à la question n° N (un numéro sans son `%d` la demande aussi) |
 | `%all%` | Envoie à tous les sites connectés au lieu du panneau actif |
 | `%clearbuf%` | Vide le cache des dossiers et liste à nouveau le dossier |
 | `&window` | Affiche les réponses dans la fenêtre *Envoyer une commande RAW* |

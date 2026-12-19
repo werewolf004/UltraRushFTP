@@ -50,11 +50,17 @@ fn render_screenshot() {
     // No mIRC link window: the screenshots must not disturb a running FTPRush.
     app.ipc_enabled = false;
     // No accessibility check here (see `ui_tests`): these are pictures.
-    let mut harness = Harness::builder().with_size(WINDOW).with_accessibility_check(false).wgpu().build_eframe(move |cc| {
-        crate::theme::install_fonts(&cc.egui_ctx);
-        crate::theme::apply(&cc.egui_ctx, app.is_dark());
-        app
-    });
+    let mut harness = Harness::builder()
+        .with_size(WINDOW)
+        .with_accessibility_check(false)
+        // The harness sets its own theme after the application's.
+        .with_theme(if crate::theme::start_dark() { eframe::egui::Theme::Dark } else { eframe::egui::Theme::Light })
+        .wgpu()
+        .build_eframe(move |cc| {
+            crate::theme::install_fonts(&cc.egui_ctx);
+            crate::theme::apply(&cc.egui_ctx, app.is_dark());
+            app
+        });
     // Real time: connections, listings and transfers come from the demo server.
     let start = Instant::now();
     while start.elapsed().as_secs_f64() < wait {

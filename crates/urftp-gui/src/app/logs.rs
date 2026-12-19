@@ -190,6 +190,8 @@ mod tests {
 
     #[test]
     fn lines_show_the_site_or_the_panel() {
+        // The expected text depends on the language, which other tests change.
+        let _lock = crate::TEST_LOCK.lock();
         let e = LogEntry {
             side: 1,
             kind: LogKind::Command,

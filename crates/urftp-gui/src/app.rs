@@ -4461,9 +4461,12 @@ impl PaneViewer<'_> {
                             (_, Some(t)) if t > 0 => done as f32 / t as f32,
                             _ => 0.0,
                         };
+                        // The percentage is dark in the light theme: it needs a light bar.
+                        let dark = ui.visuals().dark_mode;
+                        let fill = if dark { p.accent_fill } else { ui.visuals().selection.bg_fill };
                         let bar = ui.add(
                             egui::ProgressBar::new(frac.clamp(0.0, 1.0))
-                                .fill(look::progress_fill(ui.visuals().dark_mode).unwrap_or(p.accent_fill))
+                                .fill(look::progress_fill(dark).unwrap_or(fill))
                                 .show_percentage()
                                 .corner_radius(6),
                         );

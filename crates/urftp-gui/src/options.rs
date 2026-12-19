@@ -1035,7 +1035,7 @@ fn notifications_ui(ui: &mut egui::Ui, n: &mut urftp_core::settings::NotifySetti
                 NotifyEvent::NewItems => t!("notify.ev_new_items"),
             };
             ui.label(&name);
-            let r = ui.add(theme::single_line(&mut s.sound).hint_text(t!("options.nt_sound_hint")).desired_width(220.0));
+            let r = ui.add(theme::single_line(&mut s.sound).hint_text(t!("options.nt_sound_hint")).min_size(egui::vec2(120.0, 0.0)));
             theme::name(&r, format!("{name}: {}", t!("options.nt_sound")));
             if ui.button(t!("common.browse")).clicked()
                 && let Some(p) = rfd::FileDialog::new().add_filter("WAV", &["wav"]).pick_file()

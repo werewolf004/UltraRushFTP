@@ -126,6 +126,8 @@ fn tune(mut v: Visuals, dark: bool) -> Visuals {
     v.hyperlink_color = p.accent_text;
     v.window_shadow = Shadow { offset: [0, 6], blur: 24, spread: 0, color: Color32::from_black_alpha(if dark { 110 } else { 45 }) };
     v.popup_shadow = Shadow { offset: [0, 4], blur: 14, spread: 0, color: Color32::from_black_alpha(if dark { 90 } else { 35 }) };
+    // Space between the cells of the lists: 8 px between columns, 6 px between rows.
+    v.table.cell_margin = egui::Margin::symmetric(4, 3);
     v.error_fg_color = p.error;
     v.warn_fg_color = p.warning;
     if dark {
@@ -150,7 +152,7 @@ fn tune(mut v: Visuals, dark: bool) -> Visuals {
         v.window_fill = Color32::from_rgb(0xE2, 0xE5, 0xEA);
         v.extreme_bg_color = Color32::from_rgb(0xE6, 0xE9, 0xED);
         v.faint_bg_color = Color32::from_rgb(0xDE, 0xE2, 0xE8);
-        v.code_bg_color = Color32::from_rgb(0xD0, 0xD5, 0xDC);
+        v.code.bg_color = Color32::from_rgb(0xD0, 0xD5, 0xDC);
         v.weak_text_color = Some(Color32::from_rgb(0x4A, 0x52, 0x60));
         v.selection.bg_fill = Color32::from_rgb(0xA9, 0xC4, 0xF0);
         v.selection.stroke = Stroke::new(1.5, Color32::from_rgb(0x0F, 0x2F, 0x6E));
@@ -499,7 +501,7 @@ mod tests {
                     check(&mut failures, &format!("{theme}: {fg_name} on {bg_name}"), fg, bg, TEXT);
                 }
             }
-            check(&mut failures, &format!("{theme}: code"), v.text_color(), v.code_bg_color, TEXT);
+            check(&mut failures, &format!("{theme}: code"), v.text_color(), v.code.bg_color, TEXT);
             check(&mut failures, &format!("{theme}: text in a selection"), v.text_color(), v.selection.bg_fill, TEXT);
             check(&mut failures, &format!("{theme}: selected row"), v.selection.stroke.color, v.selection.bg_fill, TEXT);
             for (state, w) in [
