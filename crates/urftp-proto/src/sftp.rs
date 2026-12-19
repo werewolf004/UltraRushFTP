@@ -569,6 +569,76 @@ async fn stalled<T>(limit: Option<Duration>, f: impl std::future::Future<Output 
 mod tests {
     use super::*;
 
+    /// russh drops an algorithm without an error when its crate feature is missing: this
+    /// list must only change on purpose.
+    #[test]
+    fn every_ssh_algorithm_is_still_offered() {
+        let p = preferred_algorithms();
+        assert_eq!(
+            p.kex.iter().map(AsRef::<str>::as_ref).collect::<Vec<_>>(),
+            [
+                "mlkem768x25519-sha256",
+                "curve25519-sha256",
+                "curve25519-sha256@libssh.org",
+                "diffie-hellman-group-exchange-sha256",
+                "diffie-hellman-group18-sha512",
+                "diffie-hellman-group17-sha512",
+                "diffie-hellman-group16-sha512",
+                "diffie-hellman-group15-sha512",
+                "diffie-hellman-group14-sha256",
+                "ecdh-sha2-nistp256",
+                "ecdh-sha2-nistp384",
+                "ecdh-sha2-nistp521",
+                "diffie-hellman-group14-sha1",
+                "diffie-hellman-group-exchange-sha1",
+                "diffie-hellman-group1-sha1",
+                "ext-info-c",
+                "ext-info-s",
+                "kex-strict-c-v00@openssh.com",
+                "kex-strict-s-v00@openssh.com",
+            ]
+        );
+        assert_eq!(
+            p.cipher.iter().map(AsRef::<str>::as_ref).collect::<Vec<_>>(),
+            [
+                "chacha20-poly1305@openssh.com",
+                "aes256-gcm@openssh.com",
+                "aes256-ctr",
+                "aes192-ctr",
+                "aes128-ctr",
+                "aes256-cbc",
+                "aes192-cbc",
+                "aes128-cbc",
+                "3des-cbc",
+            ]
+        );
+        assert_eq!(
+            p.mac.iter().map(AsRef::<str>::as_ref).collect::<Vec<_>>(),
+            [
+                "hmac-sha2-512-etm@openssh.com",
+                "hmac-sha2-256-etm@openssh.com",
+                "hmac-sha2-512",
+                "hmac-sha2-256",
+                "hmac-sha1-etm@openssh.com",
+                "hmac-sha1",
+            ]
+        );
+        assert_eq!(
+            p.key.iter().map(ToString::to_string).collect::<Vec<_>>(),
+            [
+                "ssh-ed25519",
+                "ecdsa-sha2-nistp256",
+                "ecdsa-sha2-nistp384",
+                "ecdsa-sha2-nistp521",
+                "rsa-sha2-512",
+                "rsa-sha2-256",
+                "ssh-rsa",
+                "ssh-dss",
+            ]
+        );
+        assert_eq!(p.compression.iter().map(AsRef::<str>::as_ref).collect::<Vec<_>>(), ["none", "zlib", "zlib@openssh.com",]);
+    }
+
     #[test]
     fn unix_time_conversion() {
         let t = unix_to_ftptime(0);
