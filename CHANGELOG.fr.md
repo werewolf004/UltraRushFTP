@@ -10,6 +10,11 @@ la traduction.
 
 ## [Non publié]
 
+## [0.16.2] - 2026-12-19
+
+Mises à jour de sécurité, egui 0.38, russh 0.66, et usage gratuit des versions
+officielles.
+
 ### Modifié
 
 - Licence : chacun peut maintenant télécharger les versions officielles sur le dépôt
@@ -671,7 +676,8 @@ réels.
 - Alerte connue acceptée : `RUSTSEC-2023-0071` dans `rsa` (utilisée pour les clés SSH
   RSA) ; voir [SECURITY.fr.md](SECURITY.fr.md).
 
-[Non publié]: https://github.com/werewolf004/UltraRushFTP/compare/v0.16.1...HEAD
+[Non publié]: https://github.com/werewolf004/UltraRushFTP/compare/v0.16.2...HEAD
+[0.16.2]: https://github.com/werewolf004/UltraRushFTP/compare/v0.16.1...v0.16.2
 [0.16.1]: https://github.com/werewolf004/UltraRushFTP/compare/v0.16.0...v0.16.1
 [0.16.0]: https://github.com/werewolf004/UltraRushFTP/compare/v0.15.1...v0.16.0
 [0.15.1]: https://github.com/werewolf004/UltraRushFTP/compare/v0.15.0...v0.15.1
