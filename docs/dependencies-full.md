@@ -6,24 +6,24 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | Crate | Version | License / Licence | Use / Usage |
 |---|---|---|---|
 | accesskit | 0.25.2 | MIT OR Apache-2.0 | runtime |
-| accesskit_consumer | 0.39.2 | MIT OR Apache-2.0 | runtime |
-| accesskit_windows | 0.35.2 | MIT OR Apache-2.0 | runtime |
-| accesskit_winit | 0.34.2 | Apache-2.0 | runtime |
+| accesskit_consumer | 0.39.3 | MIT OR Apache-2.0 | runtime |
+| accesskit_windows | 0.35.3 | MIT OR Apache-2.0 | runtime |
+| accesskit_winit | 0.34.3 | Apache-2.0 | runtime |
 | adler2 | 2.0.1 | 0BSD OR MIT OR Apache-2.0 | runtime |
 | aead | 0.6.1 | MIT OR Apache-2.0 | runtime |
 | aes | 0.9.4 | MIT OR Apache-2.0 | runtime |
 | aes-gcm | 0.11.1 | Apache-2.0 OR MIT | runtime |
-| ahash | 0.8.14 | MIT OR Apache-2.0 | runtime |
+| ahash | 0.8.17 | MIT OR Apache-2.0 | runtime |
 | aho-corasick | 1.1.5 | Unlicense OR MIT | runtime |
-| allocator-api2 | 0.2.21 | MIT OR Apache-2.0 | runtime |
+| allocator-api2 | 0.2.22 | MIT OR Apache-2.0 | runtime |
 | arboard | 3.7.0 | MIT OR Apache-2.0 | runtime |
 | argon2 | 0.6.0 | MIT OR Apache-2.0 | runtime |
-| arrayvec | 0.7.8 | MIT OR Apache-2.0 | runtime |
+| arrayvec | 0.7.9 | MIT OR Apache-2.0 | runtime |
 | ash | 0.38.0+1.3.281 | MIT OR Apache-2.0 | runtime |
 | asn1-rs | 0.7.2 | MIT OR Apache-2.0 | build/test |
 | asn1-rs-derive | 0.6.0 | MIT OR Apache-2.0 | build/test |
 | asn1-rs-impl | 0.2.0 | MIT/Apache-2.0 | build/test |
-| autocfg | 1.5.1 | Apache-2.0 OR MIT | build/test |
+| autocfg | 1.5.2 | Apache-2.0 OR MIT | build/test |
 | base16ct | 1.0.0 | Apache-2.0 OR MIT | runtime |
 | base64 | 0.23.1 | MIT OR Apache-2.0 | runtime |
 | base64ct | 1.8.3 | Apache-2.0 OR MIT | runtime |
@@ -32,35 +32,35 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | bit-vec | 0.9.1 | Apache-2.0 OR MIT | runtime |
 | bitflags | 2.13.2 | MIT OR Apache-2.0 | runtime |
 | blake2 | 0.11.0 | MIT OR Apache-2.0 | runtime |
-| block-buffer | 0.12.1 | MIT OR Apache-2.0 | runtime |
+| block-buffer | 0.12.3 | MIT OR Apache-2.0 | runtime |
 | block-padding | 0.4.2 | MIT OR Apache-2.0 | runtime |
 | blowfish | 0.10.0 | MIT OR Apache-2.0 | runtime |
 | bytemuck | 1.25.2 | Zlib OR Apache-2.0 OR MIT | runtime |
 | bytemuck_derive | 1.12.1 | Zlib OR Apache-2.0 OR MIT | runtime |
-| byteorder | 1.5.0 | Unlicense OR MIT | runtime |
+| byteorder | 1.5.1 | Unlicense OR MIT | runtime |
 | byteorder-lite | 0.1.0 | Unlicense OR MIT | runtime |
 | bytes | 1.12.2 | MIT | runtime |
 | cbc | 0.2.1 | MIT OR Apache-2.0 | runtime |
-| cc | 1.11.3 | MIT OR Apache-2.0 | build/test |
+| cc | 1.15.0 | MIT OR Apache-2.0 | build/test |
 | cfg_aliases | 0.2.2 | MIT | build/test |
 | cfg-if | 1.0.5 | MIT OR Apache-2.0 | runtime |
 | chacha20 | 0.10.2 | MIT OR Apache-2.0 | runtime |
 | cipher | 0.5.2 | MIT OR Apache-2.0 | runtime |
-| clipboard-win | 5.4.3 | BSL-1.0 | runtime |
+| clipboard-win | 5.5.0 | BSL-1.0 | runtime |
 | cmov | 0.5.4 | Apache-2.0 OR MIT | runtime |
 | codespan-reporting | 0.13.1 | Apache-2.0 | runtime |
 | color | 0.3.3 | Apache-2.0 OR MIT | runtime |
 | const-oid | 0.10.3 | Apache-2.0 OR MIT | runtime |
 | core_detect | 1.0.0 | MIT/Apache-2.0 | runtime |
 | cpubits | 0.1.1 | MIT OR Apache-2.0 | runtime |
-| cpufeatures | 0.3.1 | MIT OR Apache-2.0 | runtime |
+| cpufeatures | 0.3.2 | MIT OR Apache-2.0 | runtime |
 | crc32fast | 1.5.6 | MIT OR Apache-2.0 | runtime |
 | crossbeam-utils | 0.8.23 | MIT OR Apache-2.0 | runtime |
-| crypto-bigint | 0.7.11 | Apache-2.0 OR MIT | runtime |
+| crypto-bigint | 0.7.12 | Apache-2.0 OR MIT | runtime |
 | crypto-common | 0.2.2 | MIT OR Apache-2.0 | runtime |
 | crypto-primes | 0.7.2 | Apache-2.0 OR MIT | runtime |
 | ctr | 0.10.1 | MIT OR Apache-2.0 | runtime |
-| ctutils | 0.4.8 | Apache-2.0 OR MIT | runtime |
+| ctutils | 0.4.9 | Apache-2.0 OR MIT | runtime |
 | cursor-icon | 1.2.0 | MIT OR Apache-2.0 OR Zlib | runtime |
 | curve25519-dalek | 5.1.0 | BSD-3-Clause | runtime |
 | curve25519-dalek-derive | 0.1.1 | MIT/Apache-2.0 | runtime |
@@ -77,7 +77,7 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | dpi | 0.1.2 | Apache-2.0 AND MIT | runtime |
 | dsa | 0.7.0 | Apache-2.0 OR MIT | runtime |
 | duplicate | 2.0.1 | MIT OR Apache-2.0 | runtime |
-| ecdsa | 0.17.0 | Apache-2.0 OR MIT | runtime |
+| ecdsa | 0.17.1 | Apache-2.0 OR MIT | runtime |
 | ecolor | 0.37.0 | MIT OR Apache-2.0 | runtime |
 | ed25519 | 3.0.0 | Apache-2.0 OR MIT | runtime |
 | ed25519-dalek | 3.0.0 | BSD-3-Clause | runtime |
@@ -108,7 +108,7 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | fdeflate | 0.3.7 | MIT OR Apache-2.0 | runtime |
 | fearless_simd | 0.4.1 | Apache-2.0 OR MIT | runtime |
 | ff | 0.14.0 | MIT/Apache-2.0 | runtime |
-| find-msvc-tools | 0.1.15 | MIT OR Apache-2.0 | build/test |
+| find-msvc-tools | 0.1.18 | MIT OR Apache-2.0 | build/test |
 | flate2 | 1.1.11 | MIT OR Apache-2.0 | runtime |
 | foldhash | 0.2.0 | Zlib | runtime |
 | font-types | 0.12.7 | MIT OR Apache-2.0 | runtime |
@@ -124,7 +124,7 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | futures-task | 0.3.34 | MIT OR Apache-2.0 | runtime |
 | futures-util | 0.3.34 | MIT OR Apache-2.0 | runtime |
 | getrandom | 0.2.17 | MIT OR Apache-2.0 | runtime |
-| getrandom | 0.4.3 | MIT OR Apache-2.0 | runtime |
+| getrandom | 0.4.4 | MIT OR Apache-2.0 | runtime |
 | ghash | 0.6.0 | Apache-2.0 OR MIT | runtime |
 | gl_generator | 0.14.0 | Apache-2.0 | build/test |
 | glifo | 0.3.0 | Apache-2.0 OR MIT | runtime |
@@ -146,7 +146,7 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | hex-literal | 1.1.0 | MIT OR Apache-2.0 | runtime |
 | hkdf | 0.13.0 | MIT OR Apache-2.0 | runtime |
 | hmac | 0.13.0 | MIT OR Apache-2.0 | runtime |
-| hybrid-array | 0.4.15 | MIT OR Apache-2.0 | runtime |
+| hybrid-array | 0.4.16 | MIT OR Apache-2.0 | runtime |
 | icu_collections | 2.4.0 | Unicode-3.0 | runtime |
 | icu_locale_core | 2.4.0 | Unicode-3.0 | runtime |
 | icu_normalizer | 2.4.0 | Unicode-3.0 | runtime |
@@ -157,19 +157,19 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | idna | 1.1.0 | MIT OR Apache-2.0 | runtime |
 | idna_adapter | 1.2.2 | Apache-2.0 OR MIT | runtime |
 | image | 0.25.10 | MIT OR Apache-2.0 | runtime |
-| indexmap | 2.14.2 | Apache-2.0 OR MIT | runtime |
+| indexmap | 2.15.0 | Apache-2.0 OR MIT | runtime |
 | inout | 0.2.6 | MIT OR Apache-2.0 | runtime |
 | itertools | 0.15.0 | MIT OR Apache-2.0 | runtime |
 | itoa | 1.0.19 | MIT OR Apache-2.0 | runtime |
-| jiff | 1.0.3 | Unlicense OR MIT | runtime |
-| jiff-core | 1.0.2 | Unlicense OR MIT | runtime |
-| jobserver | 0.1.35 | MIT OR Apache-2.0 | build/test |
-| keccak | 0.2.2 | Apache-2.0 OR MIT | runtime |
+| jiff | 1.1.1 | Unlicense OR MIT | runtime |
+| jiff-core | 1.1.1 | Unlicense OR MIT | runtime |
+| jobserver | 0.1.36 | MIT OR Apache-2.0 | build/test |
+| keccak | 0.2.4 | Apache-2.0 OR MIT | runtime |
 | kem | 0.3.0 | Apache-2.0 OR MIT | runtime |
 | khronos_api | 3.1.0 | Apache-2.0 | build/test |
 | khronos-egl | 6.0.0 | MIT/Apache-2.0 | runtime |
 | kittest | 0.5.0 | MIT OR Apache-2.0 | build/test |
-| kurbo | 0.13.1 | Apache-2.0 OR MIT | runtime |
+| kurbo | 0.13.2 | Apache-2.0 OR MIT | runtime |
 | lazy_static | 1.5.1 | MIT OR Apache-2.0 | build/test |
 | libc | 0.2.191 | MIT OR Apache-2.0 | runtime |
 | libloading | 0.8.9 | ISC | runtime |
@@ -182,17 +182,17 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | log | 0.4.35 | MIT OR Apache-2.0 | runtime |
 | md-5 | 0.11.0 | MIT OR Apache-2.0 | runtime |
 | md5 | 0.8.1 | Apache-2.0 OR MIT | runtime |
-| memchr | 2.8.3 | Unlicense OR MIT | runtime |
+| memchr | 2.8.4 | Unlicense OR MIT | runtime |
 | memmap2 | 0.9.12 | MIT OR Apache-2.0 | runtime |
 | mime | 0.3.18 | MIT OR Apache-2.0 | runtime |
 | mime_guess2 | 2.3.1 | MIT | runtime |
 | minimal-lexical | 0.2.1 | MIT/Apache-2.0 | build/test |
 | miniz_oxide | 0.8.9 | MIT OR Zlib OR Apache-2.0 | runtime |
 | miniz_oxide | 0.9.1 | MIT OR Zlib OR Apache-2.0 | runtime |
-| mio | 1.2.5 | MIT | runtime |
-| ml-kem | 0.3.4 | Apache-2.0 OR MIT | runtime |
-| module-lattice | 0.2.4 | Apache-2.0 OR MIT | runtime |
-| moxcms | 0.8.1 | BSD-3-Clause OR Apache-2.0 | runtime |
+| mio | 1.2.6 | MIT | runtime |
+| ml-kem | 0.3.8 | Apache-2.0 OR MIT | runtime |
+| module-lattice | 0.2.7 | Apache-2.0 OR MIT | runtime |
+| moxcms | 0.8.2 | BSD-3-Clause OR Apache-2.0 | runtime |
 | multiversion_no_op | 1.0.0 | Apache-2.0 OR MIT | runtime |
 | naga | 30.0.2 | MIT OR Apache-2.0 | runtime |
 | naga-types | 30.0.2 | MIT OR Apache-2.0 | runtime |
@@ -208,17 +208,17 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | ordered-float | 5.5.1 | MIT | runtime |
 | p256 | 0.14.0 | Apache-2.0 OR MIT | runtime |
 | p384 | 0.14.0 | Apache-2.0 OR MIT | runtime |
-| p521 | 0.14.0 | Apache-2.0 OR MIT | runtime |
+| p521 | 0.14.1 | Apache-2.0 OR MIT | runtime |
 | pageant | 0.2.5 | Apache-2.0 | runtime |
 | parking_lot | 0.12.5 | MIT OR Apache-2.0 | runtime |
 | parking_lot | 0.13.0 | MIT OR Apache-2.0 | runtime |
 | parking_lot_core | 0.10.0 | MIT OR Apache-2.0 | runtime |
 | parking_lot_core | 0.9.12 | MIT OR Apache-2.0 | runtime |
-| parlance | 0.1.1 | Apache-2.0 OR MIT | runtime |
+| parlance | 0.1.2 | Apache-2.0 OR MIT | runtime |
 | password-hash | 0.6.1 | MIT OR Apache-2.0 | runtime |
 | paste | 1.0.15 | MIT OR Apache-2.0 | runtime |
 | pbkdf2 | 0.13.0 | MIT OR Apache-2.0 | runtime |
-| pem | 4.0.0 | MIT | build/test |
+| pem | 4.0.1 | MIT | build/test |
 | pem-rfc7468 | 1.0.0 | Apache-2.0 OR MIT | runtime |
 | peniko | 0.6.1 | Apache-2.0 OR MIT | runtime |
 | percent-encoding | 2.3.2 | MIT OR Apache-2.0 | runtime |
@@ -246,16 +246,16 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | proc-macro2 | 1.0.107 | MIT OR Apache-2.0 | runtime |
 | proc-macro2-diagnostics | 0.10.1 | MIT/Apache-2.0 | runtime |
 | profiling | 1.0.18 | MIT OR Apache-2.0 | runtime |
-| pxfm | 0.1.30 | BSD-3-Clause OR Apache-2.0 | runtime |
+| pxfm | 0.2.2 | BSD-3-Clause OR Apache-2.0 | runtime |
 | quick-error | 2.0.1 | MIT/Apache-2.0 | runtime |
 | quote | 1.0.47 | MIT OR Apache-2.0 | runtime |
-| rand | 0.10.4 | MIT OR Apache-2.0 | runtime |
+| rand | 0.10.5 | MIT OR Apache-2.0 | runtime |
 | rand | 0.8.8 | MIT OR Apache-2.0 | build/test |
 | rand_core | 0.10.1 | MIT OR Apache-2.0 | runtime |
 | rand_core | 0.6.4 | MIT OR Apache-2.0 | build/test |
 | range-alloc | 0.1.5 | MIT OR Apache-2.0 | runtime |
 | raw-window-handle | 0.6.2 | MIT OR Apache-2.0 OR Zlib | runtime |
-| rcgen | 0.14.10 | MIT OR Apache-2.0 | build/test |
+| rcgen | 0.14.12 | MIT OR Apache-2.0 | build/test |
 | read-fonts | 0.41.0 | MIT OR Apache-2.0 | runtime |
 | regex | 1.13.2 | MIT OR Apache-2.0 | runtime |
 | regex-automata | 0.4.19 | MIT OR Apache-2.0 | runtime |
@@ -264,7 +264,7 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | rfc6979 | 0.6.0 | Apache-2.0 OR MIT | runtime |
 | rfd | 0.18.0 | MIT | runtime |
 | ring | 0.17.14 | Apache-2.0 AND ISC | runtime |
-| roxmltree | 0.21.2 | MIT OR Apache-2.0 | runtime |
+| roxmltree | 0.21.3 | MIT OR Apache-2.0 | runtime |
 | rsa | 0.10.0 | MIT OR Apache-2.0 | runtime |
 | russh | 0.65.4 | Apache-2.0 | runtime |
 | russh-cryptovec | 0.62.0 | Apache-2.0 | runtime |
@@ -272,24 +272,24 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | russh-util | 0.52.0 | Apache-2.0 | runtime |
 | rustc_version | 0.4.1 | MIT OR Apache-2.0 | build/test |
 | rustc-hash | 1.1.0 | Apache-2.0/MIT | runtime |
-| rustc-hash | 2.1.3 | Apache-2.0 OR MIT | runtime |
+| rustc-hash | 2.1.5 | Apache-2.0 OR MIT | runtime |
 | rusticata-macros | 4.1.0 | MIT/Apache-2.0 | build/test |
-| rustls | 0.23.46 | Apache-2.0 OR ISC OR MIT | runtime |
+| rustls | 0.23.49 | Apache-2.0 OR ISC OR MIT | runtime |
 | rustls-native-certs | 0.8.5 | Apache-2.0 OR ISC OR MIT | runtime |
 | rustls-pki-types | 1.16.0 | MIT OR Apache-2.0 | runtime |
 | rustls-webpki | 0.103.17 | ISC | runtime |
 | rustversion | 1.0.23 | MIT OR Apache-2.0 | build/test |
 | salsa20 | 0.11.0 | MIT OR Apache-2.0 | runtime |
-| schannel | 0.1.30 | MIT | runtime |
+| schannel | 0.1.31 | MIT | runtime |
 | scopeguard | 1.2.0 | MIT OR Apache-2.0 | runtime |
 | scrypt | 0.12.0 | MIT OR Apache-2.0 | runtime |
 | sec1 | 0.8.1 | Apache-2.0 OR MIT | runtime |
 | self_cell | 1.3.0 | Apache-2.0 OR GPL-2.0-only | runtime |
 | semver | 1.0.28 | MIT OR Apache-2.0 | build/test |
-| serde | 1.0.229 | MIT OR Apache-2.0 | runtime |
+| serde | 1.0.230 | MIT OR Apache-2.0 | runtime |
 | serde_bytes | 0.11.19 | MIT OR Apache-2.0 | runtime |
-| serde_core | 1.0.229 | MIT OR Apache-2.0 | runtime |
-| serde_derive | 1.0.229 | MIT OR Apache-2.0 | runtime |
+| serde_core | 1.0.230 | MIT OR Apache-2.0 | runtime |
+| serde_derive | 1.0.230 | MIT OR Apache-2.0 | runtime |
 | serde_json | 1.0.157 | MIT OR Apache-2.0 | runtime |
 | serde_spanned | 1.1.3 | MIT OR Apache-2.0 | build/test |
 | serdect | 0.4.3 | Apache-2.0 OR MIT | runtime |
@@ -301,12 +301,12 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | signature | 3.0.0 | Apache-2.0 OR MIT | runtime |
 | simd-adler32 | 0.3.10 | MIT | runtime |
 | simdutf8 | 0.1.5 | MIT OR Apache-2.0 | runtime |
-| siphasher | 1.0.4 | MIT OR Apache-2.0 | build/test |
+| siphasher | 1.0.5 | MIT OR Apache-2.0 | build/test |
 | skrifa | 0.44.0 | MIT OR Apache-2.0 | runtime |
 | slab | 0.4.12 | MIT | runtime |
-| smallvec | 1.16.6 | MIT OR Apache-2.0 | runtime |
+| smallvec | 1.16.7 | MIT OR Apache-2.0 | runtime |
 | smol_str | 0.2.2 | MIT OR Apache-2.0 | runtime |
-| socket2 | 0.6.5 | MIT OR Apache-2.0 | runtime |
+| socket2 | 0.6.7 | MIT OR Apache-2.0 | runtime |
 | spirv | 0.4.0+sdk-1.4.341.0 | Apache-2.0 | runtime |
 | spki | 0.8.1 | Apache-2.0 OR MIT | runtime |
 | sponge-cursor | 0.1.0 | MIT OR Apache-2.0 | runtime |
@@ -329,7 +329,7 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | time-core | 0.1.9 | MIT OR Apache-2.0 | build/test |
 | time-macros | 0.2.32 | MIT OR Apache-2.0 | build/test |
 | tinystr | 0.8.5 | Unicode-3.0 | runtime |
-| tokio | 1.54.1 | MIT | runtime |
+| tokio | 1.54.2 | MIT | runtime |
 | tokio-macros | 2.7.2 | MIT | runtime |
 | tokio-rustls | 0.26.6 | MIT OR Apache-2.0 | runtime |
 | tokio-util | 0.7.20 | MIT | runtime |
@@ -337,9 +337,9 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | toml_datetime | 1.1.3+spec-1.1.0 | MIT OR Apache-2.0 | build/test |
 | toml_parser | 1.1.7+spec-1.1.0 | MIT OR Apache-2.0 | build/test |
 | toml_writer | 1.2.0+spec-1.1.0 | MIT OR Apache-2.0 | build/test |
-| tracing | 0.1.44 | MIT | runtime |
-| tracing-attributes | 0.1.31 | MIT | runtime |
-| tracing-core | 0.1.36 | MIT | runtime |
+| tracing | 0.1.45 | MIT | runtime |
+| tracing-attributes | 0.1.32 | MIT | runtime |
+| tracing-core | 0.1.37 | MIT | runtime |
 | type-map | 0.5.1 | MIT/Apache-2.0 | runtime |
 | typenum | 1.20.1 | MIT OR Apache-2.0 | runtime |
 | unicase | 2.10.0 | MIT OR Apache-2.0 | runtime |
@@ -347,7 +347,7 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | unicode-ident | 1.0.27 | (MIT OR Apache-2.0) AND Unicode-3.0 | runtime |
 | unicode-properties | 0.1.5 | (MIT OR Apache-2.0) AND Unicode-3.0 | runtime |
 | unicode-script | 0.5.9 | MIT OR Apache-2.0 | runtime |
-| unicode-segmentation | 1.13.3 | MIT OR Apache-2.0 | runtime |
+| unicode-segmentation | 1.14.0 | MIT OR Apache-2.0 | runtime |
 | unicode-width | 0.2.3 | MIT OR Apache-2.0 | runtime |
 | universal-hash | 0.6.1 | MIT OR Apache-2.0 | runtime |
 | untrusted | 0.9.0 | ISC | runtime |
@@ -361,7 +361,7 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | vswhom | 0.1.0 | MIT | build/test |
 | vswhom-sys | 0.1.3 | MIT | build/test |
 | web-time | 1.1.0 | MIT OR Apache-2.0 | runtime |
-| webbrowser | 1.2.7 | MIT OR Apache-2.0 | runtime |
+| webbrowser | 1.2.8 | MIT OR Apache-2.0 | runtime |
 | weezl | 0.1.12 | MIT OR Apache-2.0 | runtime |
 | wgpu | 30.0.2 | MIT OR Apache-2.0 | runtime |
 | wgpu-core | 30.0.2 | MIT OR Apache-2.0 | runtime |
@@ -395,15 +395,15 @@ Total: 402 — runtime (normal dependencies, Windows x64 / dépendances normales
 | yasna | 0.6.0 | MIT OR Apache-2.0 | build/test |
 | yoke | 0.8.4 | Unicode-3.0 | runtime |
 | yoke-derive | 0.8.4 | Unicode-3.0 | runtime |
-| zerocopy | 0.8.65 | BSD-2-Clause OR Apache-2.0 OR MIT | runtime |
-| zerocopy-derive | 0.8.65 | BSD-2-Clause OR Apache-2.0 OR MIT | runtime |
+| zerocopy | 0.8.66 | BSD-2-Clause OR Apache-2.0 OR MIT | runtime |
+| zerocopy-derive | 0.8.66 | BSD-2-Clause OR Apache-2.0 OR MIT | runtime |
 | zerofrom | 0.1.8 | Unicode-3.0 | runtime |
 | zerofrom-derive | 0.1.8 | Unicode-3.0 | runtime |
 | zeroize | 1.9.2 | Apache-2.0 OR MIT | runtime |
 | zerotrie | 0.2.5 | Unicode-3.0 | runtime |
 | zerovec | 0.11.9 | Unicode-3.0 | runtime |
 | zerovec-derive | 0.11.7 | Unicode-3.0 | runtime |
-| zlib-rs | 0.6.9 | Zlib | runtime |
+| zlib-rs | 0.6.10 | Zlib | runtime |
 | zmij | 1.0.23 | MIT | runtime |
-| zune-core | 0.5.3 | MIT OR Apache-2.0 OR Zlib | runtime |
-| zune-jpeg | 0.5.15 | MIT OR Apache-2.0 OR Zlib | runtime |
+| zune-core | 0.5.5 | MIT OR Apache-2.0 OR Zlib | runtime |
+| zune-jpeg | 0.5.17 | MIT OR Apache-2.0 OR Zlib | runtime |

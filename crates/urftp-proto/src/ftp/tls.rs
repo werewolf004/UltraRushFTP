@@ -161,13 +161,21 @@ impl SignatureVerificationAlgorithm for RsaLegacy {
     }
 }
 
+/// The unmodified *ring* provider. rustls marks it deprecated because *ring* has no
+/// post-quantum key exchange; the alternative (aws-lc-rs) needs a C toolchain, and the
+/// classical key exchanges (X25519, P-256, P-384) remain what FTP servers use.
+#[expect(deprecated, reason = "no post-quantum key exchange in ring: accepted, see above")]
+fn ring_provider() -> CryptoProvider {
+    rustls::crypto::ring::default_provider()
+}
+
 /// *ring* provider completed with ECDSA P-521 verification and 1024-bit RSA keys (built
 /// once).
 pub(crate) fn crypto_provider() -> Arc<CryptoProvider> {
     static PROVIDER: OnceLock<Arc<CryptoProvider>> = OnceLock::new();
     PROVIDER
         .get_or_init(|| {
-            let mut p = rustls::crypto::ring::default_provider();
+            let mut p = ring_provider();
             let base = p.signature_verification_algorithms;
             // The legacy RSA checks replace ring's (same identifiers, wider key sizes):
             // webpki stops at the first algorithm that rejects a signature.
@@ -348,7 +356,7 @@ mod tests {
             assert!(alg.verify_signature(&pk, b"other", der.as_bytes()).is_err(), "{alg:?}");
         }
         let p = crypto_provider();
-        let ring_count = rustls::crypto::ring::default_provider().signature_verification_algorithms.mapping.len();
+        let ring_count = ring_provider().signature_verification_algorithms.mapping.len();
         assert_eq!(p.signature_verification_algorithms.mapping.len(), ring_count + 1);
         assert!(p.signature_verification_algorithms.supported_schemes().contains(&SignatureScheme::ECDSA_NISTP521_SHA512));
         assert!(p.signature_verification_algorithms.supported_schemes().contains(&SignatureScheme::ECDSA_NISTP256_SHA256));

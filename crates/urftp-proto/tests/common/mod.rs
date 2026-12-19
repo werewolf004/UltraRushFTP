@@ -278,8 +278,13 @@ impl rustls::client::danger::ServerCertVerifier for AcceptAll {
     }
 }
 
+#[expect(deprecated, reason = "no post-quantum key exchange in ring: same choice as the application")]
+fn ring_provider() -> rustls::crypto::CryptoProvider {
+    rustls::crypto::ring::default_provider()
+}
+
 fn make_tls_client() -> TlsConnector {
-    let provider = Arc::new(rustls::crypto::ring::default_provider());
+    let provider = Arc::new(ring_provider());
     let config = rustls::ClientConfig::builder_with_provider(provider.clone())
         .with_safe_default_protocol_versions()
         .unwrap()
@@ -294,7 +299,7 @@ fn make_tls() -> (TlsAcceptor, String) {
     let cert: CertificateDer<'static> = ck.cert.der().clone();
     let fp = urftp_proto::ftp::fingerprint_sha256(&cert);
     let key = PrivateKeyDer::Pkcs8(PrivatePkcs8KeyDer::from(ck.signing_key.serialize_der()));
-    let config = ServerConfig::builder_with_provider(Arc::new(rustls::crypto::ring::default_provider()))
+    let config = ServerConfig::builder_with_provider(Arc::new(ring_provider()))
         .with_safe_default_protocol_versions()
         .unwrap()
         .with_no_client_auth()
